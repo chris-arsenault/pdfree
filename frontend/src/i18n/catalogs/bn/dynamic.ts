@@ -20,8 +20,7 @@ export const dynamic = {
     "objects.selected": "{{count}}টি বস্তু বাছাই করা হয়েছে",
     "objects.duplicateDetail": "বাছাই করা {{count}}টি বস্তু নকল করুন।",
     "ocr.copied": "{{count}}টি পৃষ্ঠার লেখা কপি করা হয়েছে।",
-    "ocr.removed":
-      "{{count}}টি পৃষ্ঠা থেকে শনাক্ত লেখা সরানো হয়েছে। পূর্বাবস্থায় ফিরিয়ে আনা যায়।",
+    "ocr.removed": "{{count}}টি পৃষ্ঠা থেকে শনাক্ত লেখা সরানো হয়েছে। পূর্বাবস্থায় ফিরিয়ে আনা যায়।",
     "ocr.wordTotal": "{{count}}টি পৃষ্ঠায় {{words}} পাওয়া গেছে।",
     "ocr.fresh": "এখনই {{count}}টি পৃষ্ঠা শনাক্ত হয়েছে।",
     "ocr.pending": "{{count}}টি স্ক্যান পৃষ্ঠা এখনও শনাক্ত হয়নি।",
@@ -58,8 +57,7 @@ export const dynamic = {
   "validation.destinationCoordinates": "অবৈধ গন্তব্য স্থানাঙ্ক।",
   "page.title": "PDFree · Ahara",
   "page.description": "ব্রাউজারে PDF পূরণ, স্বাক্ষর ও সাজান। নথি আপনার ডিভাইসে থাকে।",
-  "page.socialDescription":
-    "কাগজের কাজ, কাগজ ছাড়াই। ব্রাউজারে ব্যক্তিগতভাবে PDF পূরণ, স্বাক্ষর ও সাজান।",
+  "page.socialDescription": "কাগজের কাজ, কাগজ ছাড়াই। ব্রাউজারে ব্যক্তিগতভাবে PDF পূরণ, স্বাক্ষর ও সাজান।",
   "page.imageAlt": "Ahara-এর PDFree। PDF পূরণ, স্বাক্ষর ও সাজান। নথি আপনার ডিভাইসে থাকে।",
   "page.twitterDescription":
     "ব্রাউজারে ব্যক্তিগতভাবে PDF পূরণ, স্বাক্ষর ও সাজান। নথি আপনার ডিভাইসে থাকে।",
@@ -69,8 +67,7 @@ export const dynamic = {
   "draft.savedAt": "{{date}}-এ সংরক্ষিত",
   "pages.position": "পৃষ্ঠা {{number}} / {{total}}",
   "defaults.bookmark": "শিরোনামহীন বুকমার্ক",
-  "cleanup.limitedPages":
-    "{{pages}} পৃষ্ঠাগুলো একক সাধারণ স্ক্যান ছবি নয়, তাই শুধু ছাঁটাই প্রযোজ্য।",
+  "cleanup.limitedPages": "{{pages}} পৃষ্ঠাগুলো একক সাধারণ স্ক্যান ছবি নয়, তাই শুধু ছাঁটাই প্রযোজ্য।",
   "ocr.checkingCount": "পৃষ্ঠার বিষয়বস্তু পরীক্ষা হচ্ছে… {{count}} / {{total}}",
   "ocr.willRecognize": "শনাক্ত করা হবে",
   "ocr.kept": "আগে শনাক্ত, রাখা হয়েছে",

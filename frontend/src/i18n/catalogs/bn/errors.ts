@@ -55,11 +55,9 @@ export const errors = {
   "errors.workerStopped": "PDF ওয়ার্কার থেমে গেছে। বর্তমান সম্পাদনা এখনও আছে; আবার চেষ্টা করুন।",
   "errors.workerStart": "PDF ওয়ার্কার চালু হয়নি।",
   "password.openRequired": "এই PDF-এর খোলার বা মালিকের পাসওয়ার্ড দিন।",
-  "password.openIncorrect":
-    "এই পাসওয়ার্ডে PDF আনলক হয়নি। খোলার বা মালিকের পাসওয়ার্ড চেষ্টা করুন।",
+  "password.openIncorrect": "এই পাসওয়ার্ডে PDF আনলক হয়নি। খোলার বা মালিকের পাসওয়ার্ড চেষ্টা করুন।",
   "validation.encryptedSource": "এনক্রিপ্ট করা উৎসের কাজের বাইট ও এনক্রিপশন মেটাডেটা দরকার।",
-  "validation.projectEncryptionVersion":
-    "এনক্রিপ্ট করা উৎসের জন্য প্রকল্প সংস্করণ 2 বা নতুন দরকার।",
+  "validation.projectEncryptionVersion": "এনক্রিপ্ট করা উৎসের জন্য প্রকল্প সংস্করণ 2 বা নতুন দরকার।",
   "validation.projectComments": "সংস্করণ 3 প্রকল্পের মন্তব্যের রেকর্ড দরকার।",
   "validation.projectUtilities": "সংস্করণ 4 প্রকল্পের স্পষ্ট সরঞ্জাম রেকর্ড দরকার।",
   "validation.nameRequired": "নথির নাম দিন।",
@@ -68,8 +66,7 @@ export const errors = {
   "validation.optionRequired": "প্রতিটি বিকল্পের মান দিন।",
   "validation.optionUnique": "প্রতিটি বিকল্প আলাদা হতে হবে।",
   "validation.fieldRotation": "ফর্ম ঘর এক-চতুর্থাংশ পাক ঘোরানো যায় (90°-এর গুণিতক)।",
-  "validation.radioRotation":
-    "রেডিও গোষ্ঠী কেবল 0° বস্তুর ঘূর্ণন সমর্থন করে। পরিবর্তে পৃষ্ঠা ঘোরান।",
+  "validation.radioRotation": "রেডিও গোষ্ঠী কেবল 0° বস্তুর ঘূর্ণন সমর্থন করে। পরিবর্তে পৃষ্ঠা ঘোরান।",
   "validation.number": "{{label}} একটি সংখ্যা হতে হবে।",
   "validation.range": "{{label}}-এর মান {{minimum}} থেকে {{maximum}}-এর মধ্যে হতে হবে।",
   "validation.nameLength": "নথির নামে সর্বোচ্চ {{count}}টি অক্ষর থাকতে পারে।",
@@ -82,11 +79,9 @@ export const errors = {
   "validation.checkedValue": "{{name}}-এর মান নির্বাচিত বা অনির্বাচিত হতে হবে।",
   "validation.textValue": "{{name}}-এর মান লেখা হতে হবে।",
   "validation.choiceValue": "{{name}}-এর মান একটি বিকল্প হতে হবে।",
-  "validation.radioUnsupported":
-    "রেডিও গোষ্ঠীর বস্তুর ঘূর্ণন এখন শূন্য হতে হয়। পৃষ্ঠা ঘোরানো সমর্থিত।",
+  "validation.radioUnsupported": "রেডিও গোষ্ঠীর বস্তুর ঘূর্ণন এখন শূন্য হতে হয়। পৃষ্ঠা ঘোরানো সমর্থিত।",
   "errors.destinationCoordinates": "অসমর্থিত গন্তব্য স্থানাঙ্ক।",
-  "errors.bookmarkStyle":
-    "শৈলীযুক্ত বা কাঠামোর সঙ্গে যুক্ত বুকমার্কের জন্য মূল ক্যাটালগ রাখা দরকার।",
+  "errors.bookmarkStyle": "শৈলীযুক্ত বা কাঠামোর সঙ্গে যুক্ত বুকমার্কের জন্য মূল ক্যাটালগ রাখা দরকার।",
   "errors.bookmarkAction": "অসমর্থিত বুকমার্ক কাজ।",
   "errors.destinationTree": "অসমর্থিত গন্তব্য বৃক্ষ।",
   "errors.emptyOutline": "ফাঁকা রূপরেখা ক্যাটালগ সমর্থিত নয়।",
@@ -120,13 +115,11 @@ export const errors = {
   "errors.exportPagesRequired": "রপ্তানির জন্য অন্তত একটি পৃষ্ঠা বেছে নিন।",
   "errors.commentGeometry": "PDF মন্তব্য সমর্থিত লেখা বা স্থানাঙ্কের সীমা ছাড়িয়েছে।",
   "errors.commentPageLimit": "এই PDF-এর একটি পৃষ্ঠায় 10,000টির বেশি মন্তব্য আছে।",
-  "errors.xfa":
-    "নথিতে XFA ফর্ম আছে যা PDFree নিরাপদে সম্পাদনা করতে পারে না। XFA সমর্থিত সম্পাদকে খুলুন।",
+  "errors.xfa": "নথিতে XFA ফর্ম আছে যা PDFree নিরাপদে সম্পাদনা করতে পারে না। XFA সমর্থিত সম্পাদকে খুলুন।",
   "errors.signedInput":
     "PDF-এ সনদের স্বাক্ষরের ঘর আছে। সম্পাদনা স্বাক্ষর অবৈধ করতে পারে; স্বাক্ষরবিহীন অনুলিপি ব্যবহার করুন।",
   "errors.formControls": "PDF-এ অসমর্থিত ফর্ম নিয়ন্ত্রণ আছে। সেগুলো ছাড়া অনুলিপি ব্যবহার করুন।",
-  "errors.widgetRotation":
-    "PDF-এ অসমর্থিত ঘূর্ণনের ফর্ম উইজেট আছে। এক-চতুর্থাংশ পাক ঘূর্ণন ব্যবহার করুন।",
+  "errors.widgetRotation": "PDF-এ অসমর্থিত ঘূর্ণনের ফর্ম উইজেট আছে। এক-চতুর্থাংশ পাক ঘূর্ণন ব্যবহার করুন।",
   "errors.pdfUnreadable": "ফাইলটি PDF হিসেবে পড়া যায়নি। এটি ক্ষতিগ্রস্ত বা অসমর্থিত হতে পারে।",
   "errors.pageUnits":
     "PDF অপ্রমিত পৃষ্ঠা একক ব্যবহার করে। সম্পাদনার আগে প্রমিত PDF পৃষ্ঠা এককে রূপান্তর করুন।",
@@ -209,15 +202,13 @@ export const errors = {
     "এই পরিচয়ে প্রাপকের এন্ট্রি ডিক্রিপ্ট হয়নি। মিলে যাওয়া প্রাপকের পরিচয় বেছে নিন।",
   "errors.certificateMissing": "সনদ নেই",
   "errors.certificateKeyMissing": "সনদ বা ব্যক্তিগত কী নেই",
-  "errors.recipientUnlock":
-    "প্রাপকের পরিচয় আনলক হয়নি। পাসওয়ার্ড ও সনদ/ব্যক্তিগত কী পরীক্ষা করুন।",
+  "errors.recipientUnlock": "প্রাপকের পরিচয় আনলক হয়নি। পাসওয়ার্ড ও সনদ/ব্যক্তিগত কী পরীক্ষা করুন।",
   "errors.recipientList": "PDF-এর প্রাপকের তালিকা নেই বা ফাঁকা।",
   "errors.recipientEntry": "PDF-এ অবৈধ প্রাপকের এন্ট্রি আছে।",
   "errors.recipientUnauthorized":
     "এই পরিচয় অনুমোদিত প্রাপক নয়। মিলে যাওয়া .p12 বা .pfx ফাইল বেছে নিন।",
   "errors.recipientPem": "প্রাপকের PEM সনদ পড়া যায়নি।",
-  "errors.recipientCertificate":
-    "ব্যক্তিগত কী ছাড়া X.509 প্রাপকের সনদ (.cer, .crt বা .pem) বেছে নিন।",
+  "errors.recipientCertificate": "ব্যক্তিগত কী ছাড়া X.509 প্রাপকের সনদ (.cer, .crt বা .pem) বেছে নিন।",
   "errors.recipientKeyUnsupported": "এই প্রাপকের এনক্রিপশন কী অসমর্থিত।",
   "errors.recipientEncrypt": "প্রাপকের কী দিয়ে PDF এনক্রিপ্ট হয়নি।",
   "errors.recognitionFont":
@@ -242,21 +233,18 @@ export const errors = {
   "errors.signatureSpace": "সনদের শৃঙ্খল PDF স্বাক্ষরের জায়গা ছাড়িয়েছে।",
   "errors.signatureRequirements":
     "এই স্বাক্ষরের ঘরে এমন সিড মান বা ঘরের লক দরকার যা PDFree নিরাপদে মানতে পারে না। এসব শর্ত ছাড়া অনুলিপি ব্যবহার করুন।",
-  "errors.signatureUnsigned":
-    "PDFree স্বাক্ষর বা প্রত্যয়ন যোগ করার সময় স্বাক্ষরবিহীন PDF ব্যবহার করুন।",
+  "errors.signatureUnsigned": "PDFree স্বাক্ষর বা প্রত্যয়ন যোগ করার সময় স্বাক্ষরবিহীন PDF ব্যবহার করুন।",
   "errors.pdfCatalogMissing": "PDF ক্যাটালগের উল্লেখ নেই।",
   "errors.signingAlgorithm": "এই সনদের স্বাক্ষর অ্যালগরিদম অসমর্থিত। RSA বা ECDSA ব্যবহার করুন।",
   "errors.signingCertificateRead": "স্বাক্ষরের সনদ পড়া যায়নি।",
   "errors.signingCertificateValidity": "স্বাক্ষরের সনদের মেয়াদ শেষ বা এখনও বৈধ নয়।",
   "errors.signingKeyUsageRead": "স্বাক্ষরের সনদের কী-এর ব্যবহার পড়া যায়নি।",
   "errors.signingKeyUsage": "এই সনদ ডিজিটাল স্বাক্ষর অনুমোদন করে না।",
-  "errors.signingIdentityUnlock":
-    "PKCS#12 ফাইল আনলক হয়নি। পাসওয়ার্ড ও সনদ/ব্যক্তিগত কী পরীক্ষা করুন।",
+  "errors.signingIdentityUnlock": "PKCS#12 ফাইল আনলক হয়নি। পাসওয়ার্ড ও সনদ/ব্যক্তিগত কী পরীক্ষা করুন।",
   "errors.signingKeyMismatch": "সনদ তার ব্যক্তিগত কী-এর সঙ্গে মেলে না।",
   "errors.textFont":
     "{{label}}-এ এমন অক্ষর আছে যা এই ফন্ট রপ্তানি করতে পারে না: {{characters}}। সমর্থিত ফন্ট বেছে নিন বা স্বাক্ষরের ছবি আমদানি করুন।",
-  "errors.textBox":
-    "“{{label}}” লেখা তার বাক্সে ধরছে না। রপ্তানির আগে বাক্স বড় করুন বা ফন্ট ছোট করুন।",
+  "errors.textBox": "“{{label}}” লেখা তার বাক্সে ধরছে না। রপ্তানির আগে বাক্স বড় করুন বা ফন্ট ছোট করুন।",
   "errors.encryptionHandler": "PDF অসমর্থিত বা অবৈধ এনক্রিপশন হ্যান্ডলার ব্যবহার করে।",
   "errors.bookmarkIdentities": "সদৃশ বুকমার্ক পরিচয়।",
   "errors.pageRulesDuplicate": "সদৃশ পৃষ্ঠার নিয়ম।",

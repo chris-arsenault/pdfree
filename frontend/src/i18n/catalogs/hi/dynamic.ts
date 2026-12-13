@@ -4,10 +4,7 @@ export const dynamic = {
     "document.sourceCount": "{{count}} स्रोत PDF",
     "document.imageCount": "{{count}} स्थानीय चित्र",
     "compression.reducedCount": ["{{count}} चित्र छोटा किया गया", "{{count}} चित्र छोटे किए गए"],
-    "compression.retainedCount": [
-      "{{count}} असमर्थित चित्र रखा गया",
-      "{{count}} असमर्थित चित्र रखे गए",
-    ],
+    "compression.retainedCount": ["{{count}} असमर्थित चित्र रखा गया", "{{count}} असमर्थित चित्र रखे गए"],
     "ocr.planRecognize": ["{{count}} पृष्ठ पहचाना जाएगा", "{{count}} पृष्ठ पहचाने जाएँगे"],
     "ocr.planKept": [
       "{{count}} पृष्ठ पहले से पहचाना है, रखा जाएगा",
@@ -29,10 +26,7 @@ export const dynamic = {
     "ocr.removed": "{{count}} पृष्ठ से पहचाना पाठ हटाया गया। पूर्ववत करने पर वापस आता है।",
     "ocr.wordTotal": "{{count}} पृष्ठ पर {{words}} मिले।",
     "ocr.fresh": ["अभी {{count}} पृष्ठ पहचाना गया।", "अभी {{count}} पृष्ठ पहचाने गए।"],
-    "ocr.pending": [
-      "{{count}} स्कैन पृष्ठ अभी पहचाना नहीं गया।",
-      "{{count}} स्कैन पृष्ठ अभी पहचाने नहीं गए।",
-    ],
+    "ocr.pending": ["{{count}} स्कैन पृष्ठ अभी पहचाना नहीं गया।", "{{count}} स्कैन पृष्ठ अभी पहचाने नहीं गए।"],
     "ocr.words": "{{count}} शब्द",
     "ocr.recognizeCount": "{{count}} पृष्ठ पहचानें",
     "ocr.statusCount": "{{count}} पृष्ठ: {{status}}",
@@ -70,12 +64,10 @@ export const dynamic = {
   "paper.legal": "लीगल",
   "validation.destinationCoordinates": "अमान्य गंतव्य निर्देशांक।",
   "page.title": "PDFree · Ahara",
-  "page.description":
-    "ब्राउज़र में PDF भरें, हस्ताक्षर करें और व्यवस्थित करें। दस्तावेज़ आपके डिवाइस पर रहते हैं।",
+  "page.description": "ब्राउज़र में PDF भरें, हस्ताक्षर करें और व्यवस्थित करें। दस्तावेज़ आपके डिवाइस पर रहते हैं।",
   "page.socialDescription":
     "कागज़ी काम, बिना कागज़। ब्राउज़र में निजी तौर पर PDF भरें, हस्ताक्षर करें और व्यवस्थित करें।",
-  "page.imageAlt":
-    "Ahara का PDFree। PDF भरें, हस्ताक्षर करें और व्यवस्थित करें। दस्तावेज़ आपके डिवाइस पर रहते हैं।",
+  "page.imageAlt": "Ahara का PDFree। PDF भरें, हस्ताक्षर करें और व्यवस्थित करें। दस्तावेज़ आपके डिवाइस पर रहते हैं।",
   "page.twitterDescription":
     "ब्राउज़र में निजी तौर पर PDF भरें, हस्ताक्षर करें और व्यवस्थित करें। दस्तावेज़ आपके डिवाइस पर रहते हैं।",
   "page.appDescription": "PDF स्थानीय रूप से भरें, हस्ताक्षर करें और व्यवस्थित करें।",
@@ -84,8 +76,7 @@ export const dynamic = {
   "draft.savedAt": "{{date}} को सहेजा",
   "pages.position": "पृष्ठ {{number}} / {{total}}",
   "defaults.bookmark": "बिना शीर्षक का बुकमार्क",
-  "cleanup.limitedPages":
-    "पृष्ठ {{pages}} एकल साधारण स्कैन चित्र नहीं हैं, इसलिए वहाँ केवल किनारे काटे जाएँगे।",
+  "cleanup.limitedPages": "पृष्ठ {{pages}} एकल साधारण स्कैन चित्र नहीं हैं, इसलिए वहाँ केवल किनारे काटे जाएँगे।",
   "ocr.checkingCount": "पृष्ठ सामग्री जाँची जा रही है… {{count}} / {{total}}",
   "ocr.willRecognize": "पहचाने जाएँगे",
   "ocr.kept": "पहले से पहचाने, रखे गए",
@@ -147,8 +138,7 @@ export const dynamic = {
   "cleanup.tiltClockwise": "घड़ी की दिशा में {{angle}}° झुका।",
   "cleanup.tiltCounterclockwise": "घड़ी की उलटी दिशा में {{angle}}° झुका।",
   "cleanup.paperGrain": "कागज़ {{percent}}% चमकीला है और बनावट या रंगत दिखती है।",
-  "cleanup.paperDarkening":
-    "कागज़ {{percent}}% चमकीला है; पाठ गहरा करने से कागज़ भी सफ़ेद होता है।",
+  "cleanup.paperDarkening": "कागज़ {{percent}}% चमकीला है; पाठ गहरा करने से कागज़ भी सफ़ेद होता है।",
   "cleanup.faded": "पाठ फीका है ({{percent}}% गहराई)।",
   "cleanup.darkEdges": "इन ओर स्कैनर के गहरे किनारे हैं: {{sides}}।",
   "cleanup.trims": "कटाई: {{sides}}।",

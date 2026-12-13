@@ -55,12 +55,9 @@ export const errors = {
   "errors.workerStopped": "PDF वर्कर रुक गया। वर्तमान संपादन उपलब्ध हैं; फिर कोशिश करें।",
   "errors.workerStart": "PDF वर्कर शुरू नहीं हुआ।",
   "password.openRequired": "इस PDF का खोलने वाला या स्वामी पासवर्ड दर्ज करें।",
-  "password.openIncorrect":
-    "इस पासवर्ड ने PDF अनलॉक नहीं किया। खोलने वाला या स्वामी पासवर्ड आज़माएँ।",
-  "validation.encryptedSource":
-    "एन्क्रिप्ट किए स्रोतों को कार्यशील बाइट और एन्क्रिप्शन मेटाडेटा चाहिए।",
-  "validation.projectEncryptionVersion":
-    "एन्क्रिप्ट किए स्रोतों को परियोजना संस्करण 2 या नया चाहिए।",
+  "password.openIncorrect": "इस पासवर्ड ने PDF अनलॉक नहीं किया। खोलने वाला या स्वामी पासवर्ड आज़माएँ।",
+  "validation.encryptedSource": "एन्क्रिप्ट किए स्रोतों को कार्यशील बाइट और एन्क्रिप्शन मेटाडेटा चाहिए।",
+  "validation.projectEncryptionVersion": "एन्क्रिप्ट किए स्रोतों को परियोजना संस्करण 2 या नया चाहिए।",
   "validation.projectComments": "संस्करण 3 की परियोजनाओं को टिप्पणी रिकॉर्ड चाहिए।",
   "validation.projectUtilities": "संस्करण 4 की परियोजनाओं को स्पष्ट उपकरण रिकॉर्ड चाहिए।",
   "validation.nameRequired": "दस्तावेज़ का नाम दें।",
@@ -69,8 +66,7 @@ export const errors = {
   "validation.optionRequired": "हर विकल्प का मान दें।",
   "validation.optionUnique": "हर विकल्प अलग होना चाहिए।",
   "validation.fieldRotation": "फ़ॉर्म फ़ील्ड चौथाई चक्कर (90° के गुणक) में घूम सकते हैं।",
-  "validation.radioRotation":
-    "रेडियो समूह केवल 0° ऑब्जेक्ट घुमाव स्वीकारते हैं। इसके बजाय पृष्ठ घुमाएँ।",
+  "validation.radioRotation": "रेडियो समूह केवल 0° ऑब्जेक्ट घुमाव स्वीकारते हैं। इसके बजाय पृष्ठ घुमाएँ।",
   "validation.number": "{{label}} एक संख्या होनी चाहिए।",
   "validation.range": "{{label}} का मान {{minimum}} से {{maximum}} के बीच होना चाहिए।",
   "validation.nameLength": "दस्तावेज़ के नाम में अधिकतम {{count}} अक्षर हो सकते हैं।",
@@ -83,11 +79,9 @@ export const errors = {
   "validation.checkedValue": "{{name}} का मान चुना हुआ या अचयनित होना चाहिए।",
   "validation.textValue": "{{name}} का मान पाठ होना चाहिए।",
   "validation.choiceValue": "{{name}} का मान एक विकल्प होना चाहिए।",
-  "validation.radioUnsupported":
-    "रेडियो समूह अभी शून्य ऑब्जेक्ट घुमाव चाहते हैं। पृष्ठ घुमाना समर्थित है।",
+  "validation.radioUnsupported": "रेडियो समूह अभी शून्य ऑब्जेक्ट घुमाव चाहते हैं। पृष्ठ घुमाना समर्थित है।",
   "errors.destinationCoordinates": "असमर्थित गंतव्य निर्देशांक।",
-  "errors.bookmarkStyle":
-    "शैली वाले या संरचना से जुड़े बुकमार्क के लिए मूल कैटलॉग बनाए रखना ज़रूरी है।",
+  "errors.bookmarkStyle": "शैली वाले या संरचना से जुड़े बुकमार्क के लिए मूल कैटलॉग बनाए रखना ज़रूरी है।",
   "errors.bookmarkAction": "असमर्थित बुकमार्क क्रिया।",
   "errors.destinationTree": "असमर्थित गंतव्य वृक्ष।",
   "errors.emptyOutline": "खाली रूपरेखा कैटलॉग समर्थित नहीं है।",
@@ -126,11 +120,9 @@ export const errors = {
   "errors.signedInput":
     "इस PDF में प्रमाणपत्र हस्ताक्षर फ़ील्ड हैं। संपादन हस्ताक्षर अमान्य कर सकता है; अहस्ताक्षरित प्रति इस्तेमाल करें।",
   "errors.formControls": "PDF में असमर्थित फ़ॉर्म नियंत्रण हैं। उनके बिना एक प्रति इस्तेमाल करें।",
-  "errors.widgetRotation":
-    "PDF में असमर्थित घुमाव वाला फ़ॉर्म विजेट है। चौथाई चक्कर के घुमाव इस्तेमाल करें।",
+  "errors.widgetRotation": "PDF में असमर्थित घुमाव वाला फ़ॉर्म विजेट है। चौथाई चक्कर के घुमाव इस्तेमाल करें।",
   "errors.pdfUnreadable": "फ़ाइल PDF के रूप में नहीं पढ़ी गई। यह खराब या असमर्थित हो सकती है।",
-  "errors.pageUnits":
-    "PDF गैरमानक पृष्ठ इकाइयाँ इस्तेमाल करता है। संपादन से पहले मानक PDF पृष्ठ इकाइयों में बदलें।",
+  "errors.pageUnits": "PDF गैरमानक पृष्ठ इकाइयाँ इस्तेमाल करता है। संपादन से पहले मानक PDF पृष्ठ इकाइयों में बदलें।",
   "errors.annotationAppearance":
     "{{type}} एनोटेशन का समर्थित रूप नहीं है। कई-पृष्ठ लेआउट इसे सुरक्षित रूप से पृष्ठ में नहीं मिला सकता।",
   "errors.annotationTransform": "कई-पृष्ठ लेआउट निश्चित ज़ूम या घुमाव वाले एनोटेशन नहीं बचा सकता।",
@@ -177,8 +169,7 @@ export const errors = {
   "errors.projectArchiveLimit": "परियोजना 256 MB संग्रह सीमा से बड़ी है। कम स्रोत PDF सहेजें।",
   "errors.projectExpandedLimit": "खुली परियोजना का आकार समर्थित सीमा से बड़ा है।",
   "errors.projectManifestLimit": "परियोजना मैनिफ़ेस्ट बहुत बड़ा है।",
-  "errors.projectEncryptedBytes":
-    "एन्क्रिप्ट किए स्रोतों को मूल और डिक्रिप्ट किए कार्यशील बाइट चाहिए।",
+  "errors.projectEncryptedBytes": "एन्क्रिप्ट किए स्रोतों को मूल और डिक्रिप्ट किए कार्यशील बाइट चाहिए।",
   "errors.projectObjectIdentities": "परियोजना में दोहराए गए ऑब्जेक्ट पहचानकर्ता हैं।",
   "errors.projectFieldMissing": "परियोजना किसी अनुपस्थित फ़ॉर्म फ़ील्ड को संदर्भित करती है।",
   "errors.projectPageMissing": "परियोजना किसी अनुपस्थित PDF पृष्ठ को संदर्भित करती है।",
@@ -195,8 +186,7 @@ export const errors = {
   "errors.cryptMethod": "असमर्थित सार्वजनिक कुंजी क्रिप्ट फ़िल्टर विधि।",
   "errors.cryptKeyLength": "सार्वजनिक कुंजी क्रिप्ट फ़िल्टर कुंजी की लंबाई अमान्य है।",
   "errors.cryptFilter": "अमान्य सार्वजनिक कुंजी क्रिप्ट फ़िल्टर।",
-  "errors.recipientIdentityRequired":
-    "प्राप्तकर्ता की .p12 या .pfx पहचान चुनें और उसका पासवर्ड दर्ज करें।",
+  "errors.recipientIdentityRequired": "प्राप्तकर्ता की .p12 या .pfx पहचान चुनें और उसका पासवर्ड दर्ज करें।",
   "errors.cryptFilterMissing": "PDF किसी अनुपस्थित क्रिप्ट फ़िल्टर को संदर्भित करता है।",
   "errors.recipientContentMissing": "PDF में एन्क्रिप्ट की गई प्राप्तकर्ता सामग्री नहीं है।",
   "errors.oaepParameters": "असमर्थित RSA-OAEP पैरामीटर",
@@ -213,12 +203,10 @@ export const errors = {
     "यह पहचान प्राप्तकर्ता प्रविष्टि डिक्रिप्ट नहीं कर सकी। मेल खाती प्राप्तकर्ता पहचान चुनें।",
   "errors.certificateMissing": "प्रमाणपत्र मौजूद नहीं है",
   "errors.certificateKeyMissing": "प्रमाणपत्र या निजी कुंजी मौजूद नहीं है",
-  "errors.recipientUnlock":
-    "प्राप्तकर्ता पहचान अनलॉक नहीं हुई। उसका पासवर्ड और प्रमाणपत्र/निजी कुंजी जाँचें।",
+  "errors.recipientUnlock": "प्राप्तकर्ता पहचान अनलॉक नहीं हुई। उसका पासवर्ड और प्रमाणपत्र/निजी कुंजी जाँचें।",
   "errors.recipientList": "PDF की प्राप्तकर्ता सूची अनुपस्थित या खाली है।",
   "errors.recipientEntry": "PDF में अमान्य प्राप्तकर्ता प्रविष्टि है।",
-  "errors.recipientUnauthorized":
-    "यह पहचान अधिकृत प्राप्तकर्ता नहीं है। मेल खाती .p12 या .pfx फ़ाइल चुनें।",
+  "errors.recipientUnauthorized": "यह पहचान अधिकृत प्राप्तकर्ता नहीं है। मेल खाती .p12 या .pfx फ़ाइल चुनें।",
   "errors.recipientPem": "प्राप्तकर्ता PEM प्रमाणपत्र नहीं पढ़ा गया।",
   "errors.recipientCertificate":
     "निजी कुंजी के बिना X.509 प्राप्तकर्ता प्रमाणपत्र (.cer, .crt या .pem) चुनें।",
@@ -237,8 +225,7 @@ export const errors = {
     "टिप्पणियाँ या फ़ील्ड जोड़ने से पहले पृष्ठों का झुकाव सुधारें; उनकी एनोटेशन ज्यामिति सुरक्षित रूप से नहीं घुमाई जा सकती।",
   "errors.cleanedImageMissing": "साफ़ किया गया स्कैन चित्र मौजूद नहीं है।",
   "errors.recipientX509Count": "1 से 32 X.509 प्राप्तकर्ता प्रमाणपत्र चुनें, हर एक अधिकतम 2 MiB।",
-  "errors.passwordConfirmations":
-    "खोलने वाले और स्वामी पासवर्ड की पुष्टि संबंधित पासवर्ड से मिलनी चाहिए।",
+  "errors.passwordConfirmations": "खोलने वाले और स्वामी पासवर्ड की पुष्टि संबंधित पासवर्ड से मिलनी चाहिए।",
   "errors.selectText": "पहले PDF पृष्ठ का पाठ चुनें।",
   "errors.signaturePlaceholderMissing": "PDF हस्ताक्षर प्लेसहोल्डर नहीं मिला।",
   "errors.signaturePlaceholderInvalid": "PDF हस्ताक्षर प्लेसहोल्डर अमान्य है।",
@@ -246,18 +233,14 @@ export const errors = {
   "errors.signatureSpace": "प्रमाणपत्र शृंखला PDF हस्ताक्षर स्थान से बड़ी है।",
   "errors.signatureRequirements":
     "यह हस्ताक्षर फ़ील्ड ऐसे सीड मान या फ़ील्ड लॉक माँगता है जिन्हें PDFree सुरक्षित रूप से लागू नहीं कर सकता। इन शर्तों के बिना प्रति इस्तेमाल करें।",
-  "errors.signatureUnsigned":
-    "PDFree हस्ताक्षर या प्रमाणीकरण जोड़ते समय अहस्ताक्षरित PDF इस्तेमाल करें।",
+  "errors.signatureUnsigned": "PDFree हस्ताक्षर या प्रमाणीकरण जोड़ते समय अहस्ताक्षरित PDF इस्तेमाल करें।",
   "errors.pdfCatalogMissing": "PDF कैटलॉग संदर्भ मौजूद नहीं है।",
-  "errors.signingAlgorithm":
-    "इस प्रमाणपत्र का हस्ताक्षर एल्गोरिदम असमर्थित है। RSA या ECDSA इस्तेमाल करें।",
+  "errors.signingAlgorithm": "इस प्रमाणपत्र का हस्ताक्षर एल्गोरिदम असमर्थित है। RSA या ECDSA इस्तेमाल करें।",
   "errors.signingCertificateRead": "हस्ताक्षर प्रमाणपत्र नहीं पढ़ा गया।",
-  "errors.signingCertificateValidity":
-    "हस्ताक्षर प्रमाणपत्र समाप्त हो गया है या अभी मान्य नहीं है।",
+  "errors.signingCertificateValidity": "हस्ताक्षर प्रमाणपत्र समाप्त हो गया है या अभी मान्य नहीं है।",
   "errors.signingKeyUsageRead": "हस्ताक्षर प्रमाणपत्र की कुंजी का उपयोग नहीं पढ़ा गया।",
   "errors.signingKeyUsage": "यह प्रमाणपत्र डिजिटल हस्ताक्षर की अनुमति नहीं देता।",
-  "errors.signingIdentityUnlock":
-    "PKCS#12 फ़ाइल अनलॉक नहीं हुई। पासवर्ड और प्रमाणपत्र/निजी कुंजी जाँचें।",
+  "errors.signingIdentityUnlock": "PKCS#12 फ़ाइल अनलॉक नहीं हुई। पासवर्ड और प्रमाणपत्र/निजी कुंजी जाँचें।",
   "errors.signingKeyMismatch": "प्रमाणपत्र अपनी निजी कुंजी से मेल नहीं खाता।",
   "errors.textFont":
     "{{label}} में ऐसे अक्षर हैं जिन्हें यह फ़ॉन्ट निर्यात नहीं कर सकता: {{characters}}। समर्थित फ़ॉन्ट चुनें या हस्ताक्षर चित्र आयात करें।",

@@ -124,8 +124,7 @@ export const errors = {
   "errors.formControls": "يحتوي PDF على عناصر نماذج غير مدعومة. استخدم نسخة بدونها.",
   "errors.widgetRotation": "يحتوي PDF على عنصر نموذج بدوران غير مدعوم. استخدم دوران ربع دورة.",
   "errors.pdfUnreadable": "تعذرت قراءة الملف بصيغة PDF. قد يكون تالفًا أو غير مدعوم.",
-  "errors.pageUnits":
-    "يستخدم PDF وحدات صفحة غير قياسية. حوّلها إلى وحدات PDF القياسية قبل التحرير.",
+  "errors.pageUnits": "يستخدم PDF وحدات صفحة غير قياسية. حوّلها إلى وحدات PDF القياسية قبل التحرير.",
   "errors.annotationAppearance":
     "لا يوجد مظهر مدعوم للتعليق التوضيحي {{type}}. لا يمكن دمجه بأمان في تخطيط صفحات متعددة في ورقة.",
   "errors.annotationTransform":

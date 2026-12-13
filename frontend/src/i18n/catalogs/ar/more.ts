@@ -200,8 +200,7 @@ export const more = {
   "password.identity": "هوية المستلم (.p12 أو .pfx)",
   "password.identityPassword": "كلمة مرور الهوية",
   "password.pdfPassword": "كلمة مرور PDF",
-  "password.recipientHint":
-    "استخدم هوية مستلم مطابقة. لا يُحفظ مفتاحها الخاص أو كلمة مرورها أبدًا.",
+  "password.recipientHint": "استخدم هوية مستلم مطابقة. لا يُحفظ مفتاحها الخاص أو كلمة مرورها أبدًا.",
   "password.passwordHint": "استخدم كلمة مرور الفتح أو المالك. تبقى على هذا الجهاز ولا تُحفظ أبدًا.",
   "password.draftsDisabled": "المسودات المفكوكة التشفير معطلة حتى تفعّلها.",
   "preview.failed": "فشلت المعاينة.",
