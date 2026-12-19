@@ -22,7 +22,7 @@ export function Header() {
   const editor = useEditor();
   return (
     <header className="app-header">
-      <a className="brand" href="/" aria-label={tr("header.home")}>
+      <a className="brand" href="/">
         <span className="brand-icon">
           <FileText size={22} />
         </span>
